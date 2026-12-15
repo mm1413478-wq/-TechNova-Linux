@@ -7,5 +7,4 @@ sudo touch /home/TechNova/Finance/reports.txt
 sudo chown technova_finance01 /home/TechNova/Finance/reports.txt
 sudo chgrp finance /home/TechNova/Finance/reports.txt
 sudo chmod 640 /home/TechNova/Finance/reports.txt
-# sudo su - technova_it01
-# cat /home/TechNova/Finance/reports.txt
+
