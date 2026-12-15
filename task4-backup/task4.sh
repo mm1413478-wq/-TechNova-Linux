@@ -1,6 +1,4 @@
  # Task 4 - Search and Backup
-#!/bin/bash
-
 
 echo "=== TechNova Structure from Previous Tasks ==="
 ls -lR /home/TechNova
