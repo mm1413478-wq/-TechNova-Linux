@@ -1,6 +1,6 @@
 
 # Task 5 - System Monitoring - TechNova
-#!/bin/bash
+
 echo "=========================================="
 echo "  TechNova - System Monitoring"
 echo "=========================================="
